@@ -1,1 +1,1 @@
-# heterogeneous-ag-diffusion2026
+# Heterogeneous diffusion of Ag in Cu(TypeI) and Cu(TypeII)
